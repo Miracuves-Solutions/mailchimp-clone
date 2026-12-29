@@ -1,130 +1,50 @@
-# Mailchimp Clone — White-Label Marketing Automation & CRM Platform by Miracuves
+# Mailchimp Clone by Miracuves
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxchimp.mimeld.com)
-[![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/mailchimp-clone/)
-[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/mailchimp-clone/#features)
-[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/mailchimp-clone/#features)
+Mailchimp clone app to resell email marketing: templates, contact groups, campaigns, SMS, plans.
 
-**mxchimp** is a production-ready, white-label Mailchimp clone: a complete marketing-automation & CRM platform with campaigns, automation, and admin console — delivered with **100% source code ownership** in **6 working days**.
+**[See the live demo](https://miracuves.com/mailchimp-clone/#demo)** · **[Solution page](https://miracuves.com/mailchimp-clone/)** · **[Talk to us](https://miracuves.com/contact/)**
 
-> 📧 **See it running before you talk to anyone.** Live marketer console, customer portal, and admin dashboard — demo credentials are printed on the [solution page](https://miracuves.com/mailchimp-clone#demo). No sales call required.
+## Main features
 
----
+- Plans, Limits & Subscription
+- Payment Gateways
+- Saved Templates & Text Bodies
+- Contacts, Groups & Audiences
+- Three-Step Campaign Form
+- Autoresponder, Schedules & Tracker
+- Email Servers & Domain Checks
+- Bounces & Unsubscribes
+- SMS Campaigns
+- Reports & Analytics
+- Agent Seats, Notes & Tickets
+- Languages, ChatGPT Option & Third Parties
 
-## 🚀 Live Demos
+## Price
 
-| Environment | URL | What you can test |
-|---|---|---|
-| 📱 Marketer App | [mas.mimeld.com](https://mas.mimeld.com) | Send campaigns, automation, push, reports |
-| 🌐 Web Dashboard | [mxchimp.mimeld.com](https://mxchimp.mimeld.com) | Full marketing automation in browser |
-| 👤 Customer Portal | [Solution page → Demo](https://miracuves.com/mailchimp-clone#demo) | Subscriptions, preferences, history |
-| 🛠️ Admin Dashboard | [Solution page → Demo](https://miracuves.com/mailchimp-clone#demo) | Users, plans, billing, deliverability |
+| Edition | One-time price (USD) |
+|---|---|
+| Web app | $999 |
+| Web app with Android and iOS apps | $2,499 |
 
-Demo credentials for all environments: **[miracuves.com/mailchimp-clone → Demo section](https://miracuves.com/mailchimp-clone/#demo)**
+Prices checked 29 December 2026. The [solution page](https://miracuves.com/mailchimp-clone/#pricing) always shows the current price.
 
----
+## What is included
 
-## ✨ What Makes This Mailchimp Clone Different
+- Full source code, handed over to you
+- Your name, logo and colors
+- Delivery in 6 working days for the ready-made build; custom work is scoped separately
+- 60 days of guidance, 6 months of priority bug fixes and 12 months of Android and iOS compliance updates
 
-Most email-marketing scripts stop at "send a campaign." This platform ships with the features that actually run a marketing-automation *business*:
+The full list is in [what's included](https://miracuves.com/mailchimp-clone/#included), and common questions are answered in the [FAQ](https://miracuves.com/mailchimp-clone/#faq).
 
-- **Visual Automation Builder** — drag-drop automation flows with triggers, conditions, delays, and multi-channel actions — what Mailchimp and HubSpot use
-- **High-Deliverability Infra** — dedicated IP warmup, DKIM/SPF/DMARC, and bounce/spam monitoring — inbox placement is product
-- **Multi-Channel Campaigns** — email, SMS, push, webhooks, in-app — all under one campaign and one analytics — ActiveCampaign's moat
-- **AI Send-Time Optimisation** — predicts each recipient's best open window — open rates jump 15-25% automatically
-- **White-Label + Reseller** — agencies can rebrand the entire app, resell seats, and run their own pricing — Mailchimp's largest channel
+## About this repository
 
-## 📦 Core Features
+This is a product overview. The source code is delivered to clients on purchase and is not published here.
 
-**Marketer:** email & SMS campaigns · automation builder · segmentation · A/B testing · landing pages · analytics · multi-channel inbox
+## About Miracuves
 
-**Customer:** subscriptions · preferences · email center · opt-out · 1-click unsubscribe · subscriber portal
-
-**Admin:** user management · billing · deliverability reports · compliance (GDPR/CAN-SPAM) · analytics
-
-## 🏗️ Architecture
-
-```mermaid
-flowchart LR
-    A[Marketer App<br/>Mobile]
-    B[Web Dashboard<br/>React]
-    W[Customer Portal]
-    AD[Admin Dashboard]
-    A --> G[REST API<br/>Node.js]
-    B --> G
-    W --> G
-    AD --> G
-    G --> DB[(MongoDB)]
-    G --> EMAIL[Email<br/>SES/SendGrid]
-    G --> SMS[SMS<br/>Twilio]
-    EMAIL --> CUST[Customers]
-    SMS --> CUST
-```
-
-**Stack:** React web · Node.js or Laravel backend · MongoDB · SES/SendGrid/SparkPost for delivery · Redis for queue · Stripe, regional gateways
-
-## 📋 What’s Included
-
-- ✅ Full source code — backend, web, mobile apps, panels (no encryption, no license locks)
-- ✅ Deployment to your servers & app store submission assistance
-- ✅ Your branding — white-label rename, logo, colors, domain
-- ✅ 60 days post-launch support + 12 months of free updates
-- ✅ Documentation & handover
-
-**Pricing:** from **$2,499**, transparent on the [solution page](https://miracuves.com/mailchimp-clone/#features) — no "contact us for quote" games.
-
-## 🆚 Why Not Build From Scratch?
-
-Custom marketing-automation platforms run $80k–$400k and 6–12 months. A proven white-label base gets you to market in 6 working days for a fraction of that, with your budget preserved for deliverability infra and integrations.
-
-## 📚 Resources
-
-- 📖 [Mailchimp Clone — Full Solution Page](https://miracuves.com/mailchimp-clone) (features, pricing, demos, FAQ)
-- 💰 [How Much Does a Marketing Automation App Cost in 2026?](https://miracuves.com/mailchimp-clone#features) pricing breakdown & what's included
-- 📝 [Best Mailchimp Clone Script in 2026](https://miracuves.com/mailchimp-clone#features) features, pricing & launch guide
-- 🧠 [Deliverability Is the Moat — How to Get to the Inbox](https://miracuves.com/mailchimp-clone#features) DKIM/SPF/DMARC, IP warmup
-- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/mailchimp-clone#faq) every claim we make, verified
-- 💻 [Mailchimp Clone — Technical Stack](https://miracuves.com/mailchimp-clone#techstack) languages, databases, infra, payments, hosting
-- 🔄 [Mailchimp Clone — How It Works / User Flow](https://miracuves.com/mailchimp-clone#flow) step-by-step product walkthrough
-
-## 🏢 About Miracuves
-
-[Miracuves Solutions](https://miracuves.com) builds white-label clone apps and custom software from Mumbai, India — 90+ ready-made solutions, live demos for every product, transparent pricing, and delivery in 6 working days. Operating since 2010.
-
-**Talk to us:** [WhatsApp](https://wa.me/919830009649) · [Schedule a consultation](https://miracuves.com/schedule-consultation/) · [miracuves.com](https://miracuves.com)
+[Miracuves](https://miracuves.com/) is a software company in Mumbai, India, building ready-made and custom software since 2010. Every figure we publish is explained in our [facts ledger](https://miracuves.com/facts/), and client work is in the [portfolio](https://miracuves.com/portfolio/).
 
 ---
 
-### ⚠️ Note on This Repository
-
-This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/mailchimp-clone/#features). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
-
-*Keywords: mailchimp clone, mailchimp clone script, marketing automation, email marketing, CRM, white label Mailchimp, automation builder, Flutter CRM, Node.js CRM*
-
----
-
-<!--
-══════════════════════════════════════════════════
-TEMPLATE VARIABLE KEY — auto-generated from Netflix-Clone pattern
-══════════════════════════════════════════════════
-{APP_NAME}        Mailchimp Clone
-{MX_NAME}         mxchimp
-{CATEGORY}        Marketing Automation & CRM Platform
-{DEMO_WEB}        mxchimp.mimeld.com
-{PRICE}           $2,499
-{SLUG}            mailchimp-clone
-{SOLUTION_URL}    https://miracuves.com/mailchimp-clone/
-{VERTICAL}        saas_crm
-
-See /tmp/verticals/saas_crm.txt for the vertical config used to generate this README.
-══════════════════════════════════════════════════
--->
-
----
-
-## 🏛️ Sovereign Architecture & Institutional Engineering Reference
-
-For technical teams evaluating enterprise-scale deployments, custom white-label licensing, or sovereign source code ownership:
-
-- **100% Full Source Code Ownership:** Production-grade native mobile (iOS/Android) and distributed web microservices deployed to your own private AWS/GCP cloud.
-- **Zero Marketplace Take-Rates:** Retain 100% of platform gross merchandise volume (GMV) and transaction revenue with sovereign billing infrastructure.
+Third-party names and trademarks belong to their owners. Miracuves is not affiliated with, endorsed by or sponsored by them.
